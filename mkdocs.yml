@@ -1,0 +1,47 @@
+site_name: Mis Notas (Angelito)
+site_description: Notas de cursos y proyectos
+site_url: https://guaching.github.io/notes
+
+theme:
+  name: material
+  features:
+    - navigation.instant
+    - navigation.tracking
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+  language: es
+  palette:
+    - scheme: default
+      primary: teal
+      accent: indigo
+
+nav:
+  - Inicio: index.md
+  - Cursos:
+      - Python gRPC:
+          - Quickstart: cursos/python-grpc/quickstart.md
+          - Conceptos: cursos/python-grpc/conceptos.md
+      - Django REST:
+          - Índice: cursos/django-rest/index.md
+  - Proyectos:
+      - eCommerce Go: proyectos/ecommerce-go/index.md
+      - API Notas: proyectos/api-notas/index.md
+  - Snippets: snippets/index.md
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - toc:
+      permalink: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+      linenums: true
+  - pymdownx.superfences
+  - pymdownx.tabbed:
+      alternate_style: true
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/guaching
